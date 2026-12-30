@@ -22,7 +22,7 @@
     }
     .card {
       width: min(100%, 420px);
-      padding: 44px 26px 34px;
+      padding: 44px 26px;
       text-align: center;
       background: #1c1c25;
       border: 1px solid #343442;
@@ -63,13 +63,13 @@
     button:active { transform: translateY(1px); }
     button:focus-visible { outline: 3px solid #fff; outline-offset: 3px; }
     .result {
-      min-height: 26px;
       margin-top: 18px;
       font-size: 16px;
       font-weight: 700;
       line-height: 1.4;
       color: #7cf0b0;
     }
+    .result:empty { display: none; }
   </style>
 </head>
 <body>
